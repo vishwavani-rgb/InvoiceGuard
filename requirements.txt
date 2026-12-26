@@ -1,0 +1,10 @@
+﻿pandas
+numpy
+sqlalchemy
+psycopg2-binary
+python-dotenv
+kafka-python
+scikit-learn
+streamlit
+plotly
+snowflake-connector-python
